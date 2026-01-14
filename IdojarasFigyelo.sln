@@ -5,7 +5,7 @@ VisualStudioVersion = 17.9.34902.65
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IdojarasFigyelo", "IdojarasFigyelo.csproj", "{1FCF50EF-D1A3-43DF-A22B-DCEA7494D986}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IdojarasFigyelo.Tests", "..\IdojarasFigyelo.Tests\IdojarasFigyelo.Tests.csproj", "{E7AC6A07-46B7-472B-82CB-4D552D105B31}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IdojarasFigyelo.Tests", "IdojarasFigyelo.Tests\IdojarasFigyelo.Tests.csproj", "{44A8EBF0-1B6E-4238-A568-EE068A87B7FB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,10 +17,10 @@ Global
 		{1FCF50EF-D1A3-43DF-A22B-DCEA7494D986}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1FCF50EF-D1A3-43DF-A22B-DCEA7494D986}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1FCF50EF-D1A3-43DF-A22B-DCEA7494D986}.Release|Any CPU.Build.0 = Release|Any CPU
-		{E7AC6A07-46B7-472B-82CB-4D552D105B31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{E7AC6A07-46B7-472B-82CB-4D552D105B31}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{E7AC6A07-46B7-472B-82CB-4D552D105B31}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{E7AC6A07-46B7-472B-82CB-4D552D105B31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44A8EBF0-1B6E-4238-A568-EE068A87B7FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44A8EBF0-1B6E-4238-A568-EE068A87B7FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44A8EBF0-1B6E-4238-A568-EE068A87B7FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44A8EBF0-1B6E-4238-A568-EE068A87B7FB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
