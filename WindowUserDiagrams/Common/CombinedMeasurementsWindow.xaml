@@ -1,0 +1,35 @@
+﻿<Window x:Class="IdojarasFigyelo.CombinedMeasurementsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        Title="Mért adatok szűrése" Height="500" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <Label Content="Időszak:" VerticalAlignment="Center" />
+            <DatePicker x:Name="StartDatePicker" Width="120" Margin="5,0"/>
+            <Label Content="-" VerticalAlignment="Center" />
+            <DatePicker x:Name="EndDatePicker" Width="120" Margin="5,0"/>
+            <Button Content="Lekérdezés" Click="LoadButton_Click" Margin="10,0" />
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Header="Belső mérések" Grid.Column="0" Margin="5">
+                <DataGrid x:Name="IndoorDataGrid" AutoGenerateColumns="True"/>
+            </GroupBox>
+
+            <GroupBox Header="Külső mérések" Grid.Column="1" Margin="5">
+                <DataGrid x:Name="OutdoorDataGrid" AutoGenerateColumns="True"/>
+            </GroupBox>
+        </Grid>
+    </Grid>
+</Window>
